@@ -1,0 +1,19 @@
+{
+  "files.associations": {
+    "*.conf": "properties"
+  },
+  "files.exclude": {
+    "**/build": true
+  },
+  "C_Cpp.default.includePath": [
+    "${workspaceFolder}/include"
+  ],
+  "C_Cpp.default.cStandard": "gnu11",
+  "C_Cpp.default.compilerPath": "clang",
+  "C_Cpp.default.compilerArgs": [
+    "--target=x86_64-unknown-none-elf",
+    "-ffreestanding",
+    "-mno-red-zone",
+    "-mcmodel=kernel"
+  ]
+}

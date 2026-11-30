@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "SoraOS: Build ISO",
+            "type": "shell",
+            "command": "if command -v brew >/dev/null 2>&1; then export PATH=\"$(brew --prefix llvm)/bin:$(brew --prefix lld)/bin:$PATH\"; fi; make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "SoraOS: Run in QEMU",
+            "type": "shell",
+            "command": "if command -v brew >/dev/null 2>&1; then export PATH=\"$(brew --prefix llvm)/bin:$(brew --prefix lld)/bin:$PATH\"; fi; make run",
+            "problemMatcher": []
+        }
+    ]
+}
